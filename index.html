@@ -15,16 +15,14 @@
         color: #fff;
     }
 
-    /* HERO */
     .hero {
         height: 100vh;
         background: url("https://static.wixstatic.com/media/84770f_70f6a3d3a8244f348d5974acc79e54c5~mv2.jpg") center/cover no-repeat;
         display: flex;
-        flex-direction: column;
         justify-content: center;
         align-items: center;
-        text-align: center;
         position: relative;
+        text-align: center;
     }
 
     .hero::after {
@@ -35,102 +33,21 @@
         background: rgba(0,0,0,0.45);
     }
 
-    .hero-content {
+    .hero h1 {
         position: relative;
         z-index: 10;
-        padding: 20px;
-    }
-
-    .hero h1 {
-        font-size: 3rem;
+        font-size: 3.5rem;
         font-weight: 800;
-        letter-spacing: 3px;
-    }
-
-    .hero p {
-        margin-top: 10px;
-        font-size: 1.2rem;
-        opacity: 0.9;
-    }
-
-    /* SOBRE MÍ */
-    .section {
-        padding: 80px 20px;
-        max-width: 1100px;
-        margin: auto;
-        text-align: center;
-    }
-
-    .section h2 {
-        font-size: 2.4rem;
-        margin-bottom: 20px;
-        font-weight: 700;
-    }
-
-    .section p {
-        font-size: 1.1rem;
-        line-height: 1.7rem;
-        opacity: 0.85;
-    }
-
-    /* GALERÍA */
-    .gallery {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-        gap: 20px;
-        padding: 20px;
-    }
-
-    .gallery img {
-        width: 100%;
-        border-radius: 10px;
-    }
-
-    /* FOOTER */
-    footer {
-        padding: 30px;
-        text-align: center;
-        opacity: 0.7;
-        font-size: 0.9rem;
+        letter-spacing: 4px;
     }
 </style>
 </head>
 
 <body>
 
-<!-- HERO -->
 <section class="hero">
-    <div class="hero-content">
-        <h1>M22 LEONEL</h1>
-        <p>Artista | Freestyle | Música Urbana</p>
-    </div>
+    <h1>M22 LEONEL</h1>
 </section>
-
-<!-- SOBRE MI -->
-<section class="section">
-    <h2>Sobre Mí</h2>
-    <p>
-        Bienvenido al sitio oficial. Soy M22 Leonel, artista emergente con estilo urbano,
-        fusionando freestyle, música actual y energía en cada proyecto.  
-        Este espacio es mi carta de presentación al mundo.
-    </p>
-</section>
-
-<!-- GALERÍA -->
-<section class="section">
-    <h2>Galería</h2>
-    <div class="gallery">
-        <img src="https://static.wixstatic.com/media/84770f_70f6a3d3a8244f348d5974acc79e54c5~mv2.jpg" alt="">
-        <img src="https://static.wixstatic.com/media/11062b_8a74c6e5efd7409ea95eef3bc386c3c3~mv2.jpg" alt="">
-        <img src="https://static.wixstatic.com/media/11062b_d9fc4c6aa7064723849a938a0fcbb6c8~mv2.jpg" alt="">
-        <img src="https://static.wixstatic.com/media/11062b_49b15a06017f40d887c659b02da0bbeb~mv2.jpg" alt="">
-    </div>
-</section>
-
-<!-- FOOTER -->
-<footer>
-    © 2025 M22 Leonel — Sitio de muestra creado para fines demostrativos.
-</footer>
 
 </body>
 </html>
